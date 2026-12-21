@@ -34,4 +34,4 @@ chore: 杂项
 
 ## License
 
-本仓库采用 MIT License，详见 LICENSE 文件。
+本仓库采用 MITNC-1.0（MIT + No Claude），详见 LICENSE 文件。

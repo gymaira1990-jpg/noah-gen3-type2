@@ -4,6 +4,9 @@
 
 ## [未发布]
 
+### 变更
+- 开源协议：MIT → MITNC-1.0（MIT + No Claude）——排除 Anthropic PBC 及其关联方、Claude 系爬虫/模型/训练管线；工具层不否定，个人用任意 AI 助手不受限
+
 ### 安全
 - 移除硬编码 DEEPSEEK_API_KEY → 环境变量读取（context_engine.py / engine.py）
 - 全库脱敏：内部域名 / IP / 端口 / 服务器路径 → 占位符
